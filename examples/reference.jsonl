@@ -1,0 +1,3 @@
+{"case":"retry","lines":["Authentication failed","Authentication accepted"],"facts":[{"code":"failed_login","line":1},{"code":"accepted_login","line":2}]}
+{"case":"noise","lines":["Service ready"],"facts":[]}
+{"case":"missing","lines":["Authentication failed"],"facts":[{"code":"failed_login","line":1}]}

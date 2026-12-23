@@ -1,0 +1,2 @@
+{"case":"retry","facts":[{"code":"failed_login","line":1},{"code":"accepted_login","line":1}]}
+{"case":"noise","facts":[]}
